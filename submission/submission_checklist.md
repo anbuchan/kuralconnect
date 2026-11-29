@@ -12,7 +12,7 @@
 | `submission/architecture.md` | **COMPLETE** | Accurate documentation of implemented stack & workflows. |
 | `submission/final_test_report.md` | **COMPLETE** | Exact commands, counts, and honest limitations recorded. |
 | `submission/submission_checklist.md` | **COMPLETE** | This tracking checklist. |
-| Public GitHub repository (`https://github.com/anbuchan/kuralconnect`) | **PENDING / MANUAL ACTION REQUIRED** | Verified `gh` CLI is not installed and no GitHub credentials are cached on this machine; requires user authentication to create/push repo. |
+| Public GitHub repository (`https://github.com/anbuchan/kuralconnect`) | **COMPLETE** | Published publicly on branch `main`. |
 | Docker container run (`docker compose up --build`) | **MANUAL ACTION REQUIRED** | `Dockerfile` and `docker-compose.yml` are ready, but Docker is not installed on this Windows host to run the build locally. |
 | Recorded YouTube demonstration video URL | **MANUAL ACTION REQUIRED** | Record <= 3-minute walkthrough using `submission/demo_script.md` and submit link on the portal. |
 | Optional live cloud deployment URL | **MANUAL ACTION REQUIRED** | Optional; deploy container if desired and verify `GET /health`. |
