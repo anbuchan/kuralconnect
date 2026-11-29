@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 380" fill="none">
+  <ellipse cx="145" cy="356" rx="92" ry="12" fill="#040b08" fill-opacity="0.45"/>
+  <!-- Wooden Fruit Cart (foreground-side) -->
+  <rect x="44" y="216" width="128" height="84" rx="10" fill="#8b5a2b" stroke="#111815" stroke-width="2.4"/>
+  <path d="M44 242 L172 242 M44 268 L172 268" stroke="#111815" stroke-width="1.6" stroke-opacity="0.5"/>
+  <circle cx="78" cy="322" r="28" fill="#25302c" stroke="#111815" stroke-width="2.4"/>
+  <circle cx="78" cy="322" r="10" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <circle cx="142" cy="322" r="20" fill="#25302c" stroke="#111815" stroke-width="2.4"/>
+  <circle cx="142" cy="322" r="7" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <!-- Fruits on cart -->
+  <ellipse cx="70" cy="208" rx="13" ry="10" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <ellipse cx="94" cy="206" rx="13" ry="11" fill="#e05b47" stroke="#111815" stroke-width="2"/>
+  <ellipse cx="118" cy="208" rx="13" ry="10" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <path d="M134 214 C138 192 158 192 162 214 Z" fill="#2dd47a" stroke="#111815" stroke-width="2"/>
+  <!-- Vendor standing behind/beside cart -->
+  <path d="M174 210 L236 210 L242 332 C220 338 192 338 172 332 Z" fill="#e05b47" stroke="#111815" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M174 316 L241 316 L242 332 C220 338 192 338 172 332 Z" fill="#f5b942"/>
+  <path d="M176 134 C178 114 192 106 208 106 C224 106 238 114 240 134 L240 212 L174 212 Z" fill="#f5b942" stroke="#111815" stroke-width="2.4"/>
+  <path d="M178 124 L236 206 L214 212 L170 144 Z" fill="#e05b47" stroke="#111815" stroke-width="2.2"/>
+  <!-- Arm reaching toward fruit -->
+  <path d="M176 142 C156 158 144 178 134 192" stroke="#a8683e" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="132" cy="194" r="7" fill="#a8683e" stroke="#111815" stroke-width="2"/>
+  <!-- Head & Hair -->
+  <rect x="198" y="88" width="20" height="20" rx="8" fill="#a8683e" stroke="#111815" stroke-width="2.2"/>
+  <circle cx="228" cy="56" r="14" fill="#18201c" stroke="#111815" stroke-width="2.2"/>
+  <path d="M184 64 C184 40 232 40 232 64 C232 88 220 98 208 98 C196 98 184 88 184 64 Z" fill="#b87648" stroke="#111815" stroke-width="2.4"/>
+  <path d="M183 62 C183 38 232 36 232 62 C222 50 202 48 183 62 Z" fill="#18201c" stroke="#111815" stroke-width="2.2"/>
+  <circle cx="208" cy="58" r="2.2" fill="#f5b942"/>
+  <circle cx="198" cy="69" r="2.4" fill="#111815"/>
+  <circle cx="218" cy="69" r="2.4" fill="#111815"/>
+  <path d="M201 82 Q208 88 215 82" stroke="#111815" stroke-width="2" stroke-linecap="round"/>
+</svg>

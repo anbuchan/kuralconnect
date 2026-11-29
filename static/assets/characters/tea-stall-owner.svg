@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 380" fill="none">
+  <ellipse cx="140" cy="356" rx="76" ry="12" fill="#040b08" fill-opacity="0.45"/>
+  <!-- Trousers & Shoes -->
+  <path d="M114 256 L112 342 M162 256 L164 342" stroke="#25302c" stroke-width="20" stroke-linecap="round"/>
+  <rect x="100" y="338" width="24" height="11" rx="5" fill="#111815"/>
+  <rect x="152" y="338" width="24" height="11" rx="5" fill="#111815"/>
+  <!-- Olive Kurta + Apron -->
+  <path d="M94 134 C96 114 116 106 140 106 C164 106 184 114 186 134 L190 258 C158 264 122 264 90 258 Z" fill="#26654b" stroke="#111815" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M108 144 L172 144 L178 260 C152 266 128 266 102 260 Z" fill="#f4eee1" stroke="#111815" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M116 108 L116 144 M164 108 L164 144" stroke="#f5b942" stroke-width="3"/>
+  <rect x="120" y="182" width="40" height="28" rx="4" fill="#d4bfff" stroke="#111815" stroke-width="2"/>
+  <!-- Arms -->
+  <path d="M94 138 C72 154 66 184 74 204" stroke="#c98a5b" stroke-width="13" stroke-linecap="round"/>
+  <path d="M186 138 C206 154 214 176 202 192" stroke="#c98a5b" stroke-width="13" stroke-linecap="round"/>
+  <!-- Head & Beard -->
+  <rect x="129" y="88" width="22" height="22" rx="9" fill="#c98a5b" stroke="#111815" stroke-width="2.2"/>
+  <path d="M113 64 C113 38 167 38 167 64 C167 88 155 98 140 98 C125 98 113 88 113 64 Z" fill="#d69b6c" stroke="#111815" stroke-width="2.4"/>
+  <path d="M112 62 C112 36 168 34 168 62 C158 48 134 46 112 62 Z" fill="#18201c" stroke="#111815" stroke-width="2.2"/>
+  <path d="M124 63 Q129 60 134 63 M146 63 Q151 60 156 63" stroke="#111815" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="129" cy="69" r="2.5" fill="#111815"/>
+  <circle cx="151" cy="69" r="2.5" fill="#111815"/>
+  <path d="M132 84 Q140 90 148 84" stroke="#111815" stroke-width="2" stroke-linecap="round"/>
+  <!-- Steaming Brass Chai Kettle (left hand) -->
+  <path d="M54 202 L90 202 L96 244 L48 244 Z" fill="#f5b942" stroke="#111815" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M48 214 L34 204 M90 210 C102 210 102 232 94 234" stroke="#111815" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Cutting Chai Glass (right hand) + Steam -->
+  <path d="M192 178 L216 178 L212 206 L196 206 Z" fill="#f7f2e8" stroke="#111815" stroke-width="2.2"/>
+  <path d="M194 188 L214 188 L212 205 L196 205 Z" fill="#c78d4e"/>
+  <path d="M200 170 C196 160 206 154 202 144 M210 170 C206 160 216 154 212 144" stroke="#d4bfff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="74" cy="204" r="7" fill="#c98a5b" stroke="#111815" stroke-width="2"/>
+  <circle cx="198" cy="194" r="7" fill="#c98a5b" stroke="#111815" stroke-width="2"/>
+</svg>

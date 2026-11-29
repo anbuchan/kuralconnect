@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KuralConnect — Voice-First Indian Local Marketplace</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- STICKY EDITORIAL NAVIGATION -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">கு</span>
+        <span>
+          <span class="brand-wordmark">KuralConnect</span>
+          <span class="brand-sub">India's Voice-First Marketplace</span>
+        </span>
+      </a>
+
+      <nav class="topbar-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#for-vendors">For vendors</a>
+        <a href="#for-customers">For customers</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#vendor-voice" class="nav-cta-link">Try the demo</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="ttsToggleBtn" aria-pressed="true">
+          Voice Readback: ON
+        </button>
+        <button
+          type="button"
+          class="mobile-nav-toggle"
+          id="mobileNavToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO + BORDERLESS CHARACTER PARADE (DEEP FOREST GREEN) -->
+    <section id="home" class="hero-band">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span>Voice-First Commerce</span>
+            <span>Tamil, Hindi &amp; English / Tanglish</span>
+          </div>
+
+          <h1 class="hero-title">
+            India runs on small businesses.
+            <span class="hero-title-italic">Let every voice become a business.</span>
+          </h1>
+
+          <p class="hero-sub">
+            From a flower seller in Chennai to a neighbourhood shop in a small town, KuralConnect helps India's local vendors manage their businesses simply by speaking.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#character-universe" class="btn btn-primary">Explore KuralConnect</a>
+            <a href="#solution" class="btn btn-outline">Try voice demo</a>
+          </div>
+
+          <ul class="hero-meta-strip">
+            <li>Zero login friction</li>
+            <li>Offline-ready deterministic engine</li>
+            <li>Built for Livelihoods &amp; Small Business</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual-stage" id="heroVisualParallax">
+          <div class="speech-bubble speech-bubble-ta">“இன்று 30 பாக்ஸ் முருக்கு தயார்!”</div>
+          <div class="speech-bubble speech-bubble-buyer">“Confirm 2 boxes please”</div>
+          <div class="speech-bubble speech-bubble-en">“Fresh malligai 20 muzham, ₹80”</div>
+
+          <img
+            src="/static/assets/scenes/hero-market.svg"
+            alt="Illustrated Indian local market scene with vegetable cart, flower stall, tea stall, and kirana counter connected by glowing voice waves"
+            class="hero-market-backdrop"
+          />
+
+          <div class="hero-characters-layer" aria-hidden="true">
+            <img src="/static/assets/characters/vegetable-vendor.svg" alt="" class="hero-char-figure" />
+            <img src="/static/assets/characters/flower-seller.svg" alt="" class="hero-char-figure" />
+            <img src="/static/assets/characters/tea-stall-owner.svg" alt="" class="hero-char-figure" />
+            <img src="/static/assets/characters/kirana-owner.svg" alt="" class="hero-char-figure" />
+          </div>
+        </div>
+      </div>
+
+      <!-- BORDERLESS CHARACTER PARADE ENSEMBLE -->
+      <div id="character-universe" class="parade-wrapper">
+        <div class="container">
+          <div class="parade-header">
+            <div>
+              <span class="editorial-tag">The KuralConnect Universe</span>
+              <h2 id="parade-heading">Eight voices that keep every neighbourhood running</h2>
+            </div>
+            <span class="pill pill-lilac">Hover or select any character to meet them</span>
+          </div>
+
+          <div class="parade-track" id="characterParadeTrack" role="group" aria-label="Illustrated KuralConnect characters">
+            <button type="button" class="parade-card is-selected" data-character-id="muthuvel"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/vegetable-vendor.svg" alt="Muthuvel (Vegetable Vendor)" /></span><span class="parade-meta"><strong class="parade-name">Muthuvel</strong><small class="parade-role">Vegetable Vendor</small></span></button>
+            <button type="button" class="parade-card" data-character-id="meenakshi"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/flower-seller.svg" alt="Meenakshi (Flower Seller)" /></span><span class="parade-meta"><strong class="parade-name">Meenakshi</strong><small class="parade-role">Flower Seller</small></span></button>
+            <button type="button" class="parade-card" data-character-id="selvam"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/tea-stall-owner.svg" alt="Selvam (Tea-Stall Owner)" /></span><span class="parade-meta"><strong class="parade-name">Selvam</strong><small class="parade-role">Tea-Stall Owner</small></span></button>
+            <button type="button" class="parade-card" data-character-id="kaveri"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/fruit-seller.svg" alt="Kaveri (Fruit Seller)" /></span><span class="parade-meta"><strong class="parade-name">Kaveri</strong><small class="parade-role">Fruit Seller</small></span></button>
+            <button type="button" class="parade-card" data-character-id="raghavan"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/kirana-owner.svg" alt="Raghavan (Kirana Shop Owner)" /></span><span class="parade-meta"><strong class="parade-name">Raghavan</strong><small class="parade-role">Kirana Shop Owner</small></span></button>
+            <button type="button" class="parade-card" data-character-id="ananya"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/young-customer.svg" alt="Ananya (Local Customer)" /></span><span class="parade-meta"><strong class="parade-name">Ananya</strong><small class="parade-role">Local Customer</small></span></button>
+            <button type="button" class="parade-card" data-character-id="arjun"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/delivery-partner.svg" alt="Arjun (Delivery Partner)" /></span><span class="parade-meta"><strong class="parade-name">Arjun</strong><small class="parade-role">Delivery Partner</small></span></button>
+            <button type="button" class="parade-card" data-character-id="sundari"><span class="parade-portrait-wrap"><img class="parade-avatar" src="/static/assets/characters/elderly-customer.svg" alt="Paati Sundari (Elderly Local Customer)" /></span><span class="parade-meta"><strong class="parade-name">Paati Sundari</strong><small class="parade-role">Elderly Local Customer</small></span></button>
+          </div>
+        </div>
+        <div class="parade-curve-divider" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- CHARACTER SPOTLIGHT + SECTION A: THE PROBLEM (WARM IVORY) -->
+    <section id="for-vendors" class="section-shell section-ivory" aria-labelledby="problem-heading">
+      <div class="container">
+        <div class="spotlight-card spotlight-ivory reveal" aria-live="polite">
+          <div class="spotlight-art">
+            <img id="spotlightImg" src="/static/assets/characters/vegetable-vendor.svg" alt="Selected character illustration" />
+          </div>
+          <div class="spotlight-info">
+            <span class="editorial-tag editorial-tag-ink" id="spotlightRole">Vegetable Vendor</span>
+            <h3 id="spotlightName">Muthuvel</h3>
+            <p class="spotlight-quote" id="spotlightQuote">“இன்று பத்து கிலோ தக்காளி வந்திருக்கு.”</p>
+            <div class="spotlight-grid">
+              <div class="spotlight-col">
+                <strong>Their Business</strong>
+                <p id="spotlightBusiness">Fresh daily vegetables from a woven bamboo basket</p>
+              </div>
+              <div class="spotlight-col">
+                <strong>Everyday Problem</strong>
+                <p id="spotlightProblem">Hands are full sorting tomatoes and brinjals during the 7 AM rush — typing SKU updates on a phone is impossible.</p>
+              </div>
+              <div class="spotlight-col">
+                <strong>How KuralConnect Helps</strong>
+                <p id="spotlightSolution">Speaks once in Tamil ('10 kg tomato ₹40') and KuralConnect updates his live stock and price instantly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header-editorial reveal" style="margin-top:56px">
+          <span class="editorial-tag editorial-tag-ink">Section A • The Everyday Reality</span>
+          <h2 id="problem-heading">Running a business shouldn't mean <span class="serif-italic serif-italic-ink">learning software.</span></h2>
+          <p>
+            Street vendors, florists, and home kitchens already run vibrant local businesses. Yet keyboard-first merchant dashboards demand English typing, rigid forms, and constant screen time during peak market hours.
+          </p>
+        </div>
+
+        <div class="problem-track" id="problemCardsTrack">
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">01 • Memory Load</span><img class="problem-thumb" src="/static/assets/characters/vegetable-vendor.svg" alt="Muthuvel — Vegetable Vendor" /></div><h3 class="problem-title">Remembering stock across rush hours</h3><p class="problem-desc">Tracking how many boxes, plates, or muzhams remain while serving walk-in buyers leads to accidental overselling.</p><span class="problem-who">Muthuvel • Vegetable Vendor</span></article>
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">02 • Price Floors</span><img class="problem-thumb" src="/static/assets/characters/fruit-seller.svg" alt="Kaveri — Fruit Seller" /></div><h3 class="problem-title">Managing listed rates and minimum bargains</h3><p class="problem-desc">Every vendor knows their lowest acceptable rate, yet busy helpers or messy chats risk selling below margin.</p><span class="problem-who">Kaveri • Fruit Seller</span></article>
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">03 • Order Chaos</span><img class="problem-thumb" src="/static/assets/characters/kirana-owner.svg" alt="Raghavan — Kirana Shop Owner" /></div><h3 class="problem-title">Tracking customer orders without spreadsheets</h3><p class="problem-desc">Verbal promises and scattered messages create missed bookings, duplicate entries, and frustrated regular buyers.</p><span class="problem-who">Raghavan • Kirana Shop Owner</span></article>
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">04 • Language Friction</span><img class="problem-thumb" src="/static/assets/characters/elderly-customer.svg" alt="Paati Sundari — Elderly Local Customer" /></div><h3 class="problem-title">Communicating naturally in local languages</h3><p class="problem-desc">English-only merchant forms exclude fluent Tamil and Hindi business owners as well as elderly neighbourhood shoppers.</p><span class="problem-who">Paati Sundari • Elderly Local Customer</span></article>
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">05 • Slow Windows</span><img class="problem-thumb" src="/static/assets/characters/flower-seller.svg" alt="Meenakshi — Flower Seller" /></div><h3 class="problem-title">Updating products before perishables spoil</h3><p class="problem-desc">Afternoon lulls leave fresh flowers and snacks unsold because launching a quick local discount takes too much effort.</p><span class="problem-who">Meenakshi • Flower Seller</span></article>
+          <article class="problem-card"><div class="problem-card-top"><span class="editorial-tag editorial-tag-ink">06 • Peak-Hour Stress</span><img class="problem-thumb" src="/static/assets/characters/tea-stall-owner.svg" alt="Selvam — Tea-Stall Owner" /></div><h3 class="problem-title">Serving counter queues &amp; online enquiries together</h3><p class="problem-desc">A tea master pouring boiling chai cannot stop to type replies to every 'Is it available?' message.</p><span class="problem-who">Selvam • Tea-Stall Owner</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECTION B: THE SOLUTION (DEEP FOREST GREEN) -->
+    <section id="solution" class="section-shell section-forest" aria-labelledby="solution-heading">
+      <div class="container">
+        <div class="section-header-editorial reveal">
+          <span class="editorial-tag">Section B • Live Voice Demonstration</span>
+          <h2 id="solution-heading">Just speak. <span class="serif-italic">Your business is updated.</span></h2>
+          <p>
+            Watch KuralConnect convert natural Tamil, Tanglish, or Hindi speech into structured inventory using our live FastAPI extraction engine — then publish directly to the storefront.
+          </p>
+        </div>
+
+        <div class="solution-grid">
+          <div class="solution-panel reveal">
+            <div class="solution-tabs" role="group" aria-label="Voice demonstration presets">
+              <button
+                type="button"
+                class="chip is-active solution-preset-btn"
+                data-sol-lang="ta-IN"
+                data-sol-text="இன்று பத்து கிலோ தக்காளி வந்திருக்கு. கிலோ நாற்பது ரூபாய்."
+              >
+                Tamil: Tomato (10 kg • ₹40)
+              </button>
+              <button
+                type="button"
+                class="chip solution-preset-btn"
+                data-sol-lang="en-IN"
+                data-sol-text="Innaiku 30 box ghee murukku ready, 150 rupees, minimum 130."
+              >
+                Tanglish: Ghee Murukku
+              </button>
+              <button
+                type="button"
+                class="chip solution-preset-btn"
+                data-sol-lang="hi-IN"
+                data-sol-text="आज 10 किलो टमाटर तैयार, 40 रुपये, न्यूनतम 35 रुपये"
+              >
+                Hindi: Tomato (10 kg)
+              </button>
+            </div>
+
+            <span class="field-label">Vendor Speaks</span>
+            <div class="waveform-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="solution-quote-box" id="solutionTranscriptText">
+              இன்று பத்து கிலோ தக்காளி வந்திருக்கு. கிலோ நாற்பது ரூபாய்.
+            </div>
+
+            <div class="hero-ctas" style="margin-bottom:0">
+              <button type="button" class="btn btn-amber" id="solutionRunExtractBtn">
+                Run Live Extraction
+              </button>
+              <button type="button" class="btn btn-emerald" id="solutionPublishBtn">
+                Publish to Live Storefront
+              </button>
+            </div>
+          </div>
+
+          <div class="solution-panel reveal">
+            <span class="editorial-tag">Real-Time Extracted Schema (/api/voice/parse)</span>
+            <div class="extraction-kv-grid" style="margin-top:14px">
+              <div class="kv-tile">
+                <span>Product</span>
+                <strong id="solExtProduct">Tomato</strong>
+              </div>
+              <div class="kv-tile">
+                <span>Quantity</span>
+                <strong id="solExtQty">10 kg</strong>
+              </div>
+              <div class="kv-tile">
+                <span>Price</span>
+                <strong id="solExtPrice">₹40/kg</strong>
+              </div>
+              <div class="kv-tile">
+                <span>Min Floor &amp; Status</span>
+                <strong id="solExtStatus">₹40 • Ready Now</strong>
+              </div>
+            </div>
+
+            <div class="storefront-preview-mini">
+              <span class="pill pill-emerald" id="solMiniBadge">Live Storefront Synced</span>
+              <h3 id="solMiniTitle" style="margin:10px 0 4px;font-size:1.35rem;">Tomato — 10 kg</h3>
+              <p id="solMiniSub" style="margin:0;color:var(--cream);font-size:0.9rem;">
+                Selling at ₹40 per kg • Ready for local buyers in the workbench below.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECTION C: MEET THE VENDORS (WARM IVORY) -->
+    <section id="vendors" class="section-shell section-ivory" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header-editorial reveal">
+          <span class="editorial-tag editorial-tag-ink">Section C • Meet the Community</span>
+          <h2 id="gallery-heading">Every stall, cart, and buyer <span class="serif-italic serif-italic-ink">in one voice network.</span></h2>
+          <p>
+            Click any portrait to explore their real-world workflow, daily bottleneck, and how voice-first commerce meets them where they stand.
+          </p>
+        </div>
+
+        <div class="vendor-gallery-grid" id="vendorGalleryGrid">
+          <article class="gallery-card span-wide accent-emerald"><div class="gallery-art"><img src="/static/assets/characters/vegetable-vendor.svg" alt="Muthuvel — Vegetable Vendor" /><span class="gallery-quote">“இன்று பத்து கிலோ தக்காளி வந்திருக்கு.”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Vegetable Vendor • Koyambedu &amp; Local Lanes</span><h3 class="gallery-name">Muthuvel</h3><p class="gallery-story">Fresh daily vegetables from a woven bamboo basket</p><div class="gallery-details"><p><strong>Challenge: </strong>Hands are full sorting tomatoes and brinjals during the 7 AM rush — typing SKU updates on a phone is impossible.</p><p><strong>KuralConnect: </strong>Speaks once in Tamil ('10 kg tomato ₹40') and KuralConnect updates his live stock and price instantly.</p></div></div></article>
+          <article class="gallery-card span-tall accent-lilac"><div class="gallery-art"><img src="/static/assets/characters/flower-seller.svg" alt="Meenakshi — Flower Seller" /><span class="gallery-quote">“Fresh malligai poo 20 muzham ready!”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Flower Seller • Mylapore Temple Street</span><h3 class="gallery-name">Meenakshi</h3><p class="gallery-story">Fresh jasmine (malligai) &amp; marigold garlands</p><div class="gallery-details"><p><strong>Challenge: </strong>Perishable flowers wilt by evening; manual WhatsApp replies delay urgent festival and pooja orders.</p><p><strong>KuralConnect: </strong>Updates muzham counts by voice and uses Dead-Hour Rescue to clear remaining garlands before nightfall.</p></div></div></article>
+          <article class="gallery-card span-standard accent-amber"><div class="gallery-art"><img src="/static/assets/characters/tea-stall-owner.svg" alt="Selvam — Tea-Stall Owner" /><span class="gallery-quote">“Hot masala sundal 25 packet ready!”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Tea-Stall Owner • T. Nagar Corner</span><h3 class="gallery-name">Selvam</h3><p class="gallery-story">Filter coffee, ginger chai &amp; evening sundal snacks</p><div class="gallery-details"><p><strong>Challenge: </strong>No time to check messages while pouring boiling chai for commuters during peak breaks.</p><p><strong>KuralConnect: </strong>KuralConnect's AI Assistant answers stock and price questions automatically and chimes on confirmed orders.</p></div></div></article>
+          <article class="gallery-card span-standard accent-amber"><div class="gallery-art"><img src="/static/assets/characters/fruit-seller.svg" alt="Kaveri — Fruit Seller" /><span class="gallery-quote">“Sweet mangoes ready, ₹120/kg, min ₹105.”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Fruit Seller • Neighbourhood Pushcart</span><h3 class="gallery-name">Kaveri</h3><p class="gallery-story">Seasonal mangoes, pomegranates &amp; bananas</p><div class="gallery-details"><p><strong>Challenge: </strong>Customers constantly ask for discounts; tracking what price floor she can accept gets chaotic.</p><p><strong>KuralConnect: </strong>Sets a confidential minimum price by voice so the AI Assistant negotiates politely without undercutting her.</p></div></div></article>
+          <article class="gallery-card span-wide accent-emerald"><div class="gallery-art"><img src="/static/assets/characters/kirana-owner.svg" alt="Raghavan — Kirana Shop Owner" /><span class="gallery-quote">“30 box ghee murukku ready, ₹150.”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Kirana Shop Owner • Madurai Street Store</span><h3 class="gallery-name">Raghavan</h3><p class="gallery-story">Homemade snacks, ghee murukku &amp; pantry staples</p><div class="gallery-details"><p><strong>Challenge: </strong>Handwritten paper ledgers leave neighbourhood families guessing whether items are still in stock.</p><p><strong>KuralConnect: </strong>Generates a live storefront and scannable QR poster that stays synchronized with every confirmed order.</p></div></div></article>
+          <article class="gallery-card span-standard accent-lilac"><div class="gallery-art"><img src="/static/assets/characters/young-customer.svg" alt="Ananya — Local Customer" /><span class="gallery-quote">“Can you give 2 boxes for ₹135?”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Local Customer • College &amp; Home Buyer</span><h3 class="gallery-name">Ananya</h3><p class="gallery-story">Orders fresh snacks &amp; flowers from nearby trusted sellers</p><div class="gallery-details"><p><strong>Challenge: </strong>Wants to know real availability and fair local prices before walking to the market.</p><p><strong>KuralConnect: </strong>Scans the vendor's poster QR or chats with the AI Assistant to bargain fairly and reserve stock in seconds.</p></div></div></article>
+          <article class="gallery-card span-standard accent-emerald"><div class="gallery-art"><img src="/static/assets/characters/delivery-partner.svg" alt="Arjun — Delivery Partner" /><span class="gallery-quote">“Order KC-2026 confirmed for delivery!”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Delivery Partner • 3 km Hyperlocal Radius</span><h3 class="gallery-name">Arjun</h3><p class="gallery-story">Neighborhood pickup &amp; doorstep handoff</p><div class="gallery-details"><p><strong>Challenge: </strong>Unclear handwritten order slips cause confusion between pickup and local doorstep deliveries.</p><p><strong>KuralConnect: </strong>Receives clear, deduplicated order IDs with exact item counts, customer names, and fulfillment modes.</p></div></div></article>
+          <article class="gallery-card span-tall accent-lilac"><div class="gallery-art"><img src="/static/assets/characters/elderly-customer.svg" alt="Paati Sundari — Elderly Local Customer" /><span class="gallery-quote">“மல்லிகை பூ இருக்கா? 2 முழம் வேண்டும்.”</span></div><div class="gallery-body"><span class="editorial-tag editorial-tag-ink">Elderly Local Customer • West Mambalam</span><h3 class="gallery-name">Paati Sundari</h3><p class="gallery-story">Daily household shopper valuing voice accessibility</p><div class="gallery-details"><p><strong>Challenge: </strong>Small keyboard buttons and English-only checkout apps make ordering groceries tiring and inaccessible.</p><p><strong>KuralConnect: </strong>Speaks in comfortable Tamil to check availability and hears clear voice confirmations read back aloud.</p></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECTION D: HOW IT WORKS (MUTED WARM SAND) -->
+    <section id="how-it-works" class="section-shell section-sand" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header-editorial reveal">
+          <span class="editorial-tag editorial-tag-ink">Section D • Four-Step Journey</span>
+          <h2 id="how-heading">From spoken thought to <span class="serif-italic serif-italic-ink">confirmed local order.</span></h2>
+        </div>
+
+        <div class="steps-journey">
+          <article class="journey-card reveal" style="--stagger:0ms">
+            <div class="journey-num">01 — Speak</div>
+            <h3>Voice replaces typing</h3>
+            <p>Vendor speaks naturally in Tamil, Hindi, or English/Tanglish to announce fresh stock and rates.</p>
+            <img src="/static/assets/characters/flower-seller.svg" alt="Flower seller speaking an update" class="journey-char" />
+          </article>
+
+          <article class="journey-card reveal" style="--stagger:60ms">
+            <div class="journey-num">02 — Organise</div>
+            <h3>Context-aware structure</h3>
+            <p>KuralConnect extracts product, price, quantity, unit, and minimum bargain floor, asking confirmation on ambiguity.</p>
+            <img src="/static/assets/characters/kirana-owner.svg" alt="Kirana shopkeeper reviewing inventory" class="journey-char" />
+          </article>
+
+          <article class="journey-card reveal" style="--stagger:120ms">
+            <div class="journey-num">03 — Discover</div>
+            <h3>Storefront &amp; QR poster</h3>
+            <p>Live storefront updates atomically and renders a downloadable PNG poster with a scannable local QR code.</p>
+            <img src="/static/assets/characters/fruit-seller.svg" alt="Fruit seller with market cart" class="journey-char" />
+          </article>
+
+          <article class="journey-card reveal" style="--stagger:180ms">
+            <div class="journey-num">04 — Connect</div>
+            <h3>Bargain &amp; book atomically</h3>
+            <p>Buyers ask questions, bargain safely above the vendor's floor, and confirm orders with delivery or pickup.</p>
+            <img src="/static/assets/characters/delivery-partner.svg" alt="Delivery partner delivering an order" class="journey-char" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECTION E: EXPERIENCE THE PRODUCT WORKBENCH (DEEP FOREST GREEN) -->
+    <section id="features" class="section-shell section-forest" aria-labelledby="workbench-heading">
+      <div class="container">
+        <div class="section-header-editorial reveal">
+          <span class="editorial-tag">Section E • Experience the Live Product</span>
+          <h2 id="workbench-heading">Everything working <span class="serif-italic">end-to-end right here.</span></h2>
+          <p>
+            Speak or pick a sample below to update SQLite inventory, generate a real QR poster, bargain with the AI Buyer Assistant, trigger Dead-Hour Rescue, and record atomic orders.
+          </p>
+        </div>
+
+        <div class="workbench-grid">
+          <!-- 1. VENDOR VOICE CONSOLE -->
+          <section id="vendor-voice" class="card card-hero span-full" aria-labelledby="voice-heading">
+            <div class="section-head">
+              <div>
+                <span class="editorial-tag">Step 1 • Voice-First Operations</span>
+                <h3 id="voice-heading">Vendor Voice Console</h3>
+              </div>
+              <div class="listening-pill" id="listeningIndicator" data-state="idle">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span id="listeningText">Mic Ready</span>
+              </div>
+            </div>
+
+            <p class="section-sub">
+              Speak naturally in Tamil, Hindi, Tanglish, or English to update inventory, pricing, and bargaining floors.
+            </p>
+
+            <div class="voice-hero-actions">
+              <button type="button" class="btn btn-voice btn-voice-tamil" id="speakTamilBtn">
+                <span>
+                  <strong>Speak Tamil (தமிழ்)</strong>
+                  <small>ta-IN Web Speech</small>
+                </span>
+              </button>
+
+              <button type="button" class="btn btn-voice btn-voice-hindi" id="speakHindiBtn">
+                <span>
+                  <strong>Speak Hindi (हिन्दी)</strong>
+                  <small>hi-IN Web Speech</small>
+                </span>
+              </button>
+
+              <button type="button" class="btn btn-voice btn-voice-en" id="speakEnBtn">
+                <span>
+                  <strong>Speak English / Tanglish</strong>
+                  <small>en-IN Web Speech</small>
+                </span>
+              </button>
+
+              <button type="button" class="btn btn-ghost hidden" id="stopMicBtn">
+                Stop Listening
+              </button>
+            </div>
+
+            <div class="notice-banner hidden" id="voiceCompatNotice" role="status"></div>
+
+            <div class="preset-row" aria-label="Sample vendor voice commands">
+              <span class="preset-label">Quick Sample Utterances:</span>
+              <button type="button" class="chip" data-sample="Innaiku 30 box ghee murukku ready, 150 rupees, minimum 130.">
+                Ghee Murukku (Tanglish)
+              </button>
+              <button type="button" class="chip" data-sample="Fresh malligai poo 20 muzham ready, 80 rupees, minimum 70.">
+                Malligai Poo (Flowers)
+              </button>
+              <button type="button" class="chip" data-sample="Hot mutton biryani 25 plates ready, 140 rupees, minimum 120.">
+                Mutton Biryani (Food)
+              </button>
+              <button type="button" class="chip" data-sample="இன்று பத்து கிலோ தக்காளி வந்திருக்கு. கிலோ நாற்பது ரூபாய்.">
+                Tomato (தமிழ்)
+              </button>
+              <button type="button" class="chip" data-sample="இன்று 25 பாக்கெட் மசாலா சுண்டல் தயார், விலை 60 ரூபாய், குறைந்தபட்சம் 50 ரூபாய்">
+                Masala Sundal (தமிழ்)
+              </button>
+              <button type="button" class="chip" data-sample="आज 10 किलो टमाटर तैयार, 40 रुपये, न्यूनतम 35 रुपये">
+                Tomato (हिन्दी)
+              </button>
+              <button type="button" class="chip chip-warn" data-sample="Murukku 50 ready">
+                Ambiguous Input Test
+              </button>
+            </div>
+
+            <div class="transcript-box">
+              <label for="vendorTranscriptInput" class="field-label">Live Transcription / Manual Fallback</label>
+              <div class="transcript-input-row">
+                <textarea
+                  id="vendorTranscriptInput"
+                  rows="2"
+                  placeholder="Tap a Speak button above or type e.g. 'Innaiku 30 box ghee murukku ready, 150 rupees, minimum 130.'"
+                ></textarea>
+                <button type="button" class="btn btn-amber" id="parseTranscriptBtn">
+                  Extract Details
+                </button>
+              </div>
+            </div>
+
+            <!-- Draft confirmation panel -->
+            <div class="draft-panel hidden" id="draftPanel" aria-live="polite">
+              <div class="draft-head">
+                <div>
+                  <h4 id="draftTitle" style="margin:0;font-size:1.05rem;">Extracted Update — Review &amp; Confirm</h4>
+                  <p class="draft-prompt" id="draftPrompt"></p>
+                </div>
+                <div class="draft-head-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" id="readbackBtn">Read Back</button>
+                  <span class="pill" id="confidenceBadge">96% Match</span>
+                </div>
+              </div>
+
+              <div class="ambiguity-box hidden" id="ambiguityBox" role="alert">
+                <strong>Confirmation Required Before Publishing:</strong>
+                <ul id="ambiguityList"></ul>
+              </div>
+
+              <form id="confirmInventoryForm" class="draft-grid">
+                <div class="field">
+                  <label for="draftVendorName">Vendor Name</label>
+                  <input id="draftVendorName" type="text" required maxlength="120" />
+                </div>
+                <div class="field">
+                  <label for="draftProductName">Product Name</label>
+                  <input id="draftProductName" type="text" required maxlength="120" />
+                </div>
+                <div class="field">
+                  <label for="draftQuantity">Quantity</label>
+                  <input id="draftQuantity" type="number" min="0" step="1" required />
+                </div>
+                <div class="field">
+                  <label for="draftUnit">Unit</label>
+                  <input id="draftUnit" type="text" required maxlength="40" />
+                </div>
+                <div class="field">
+                  <label for="draftListedPrice">Listed Price (₹)</label>
+                  <input id="draftListedPrice" type="number" min="1" step="0.5" required />
+                </div>
+                <div class="field">
+                  <label for="draftMinPrice">Minimum Bargain Price (₹)</label>
+                  <input id="draftMinPrice" type="number" min="1" step="0.5" required />
+                </div>
+                <div class="field">
+                  <label for="draftAvailability">Availability Status</label>
+                  <input id="draftAvailability" type="text" required maxlength="80" />
+                </div>
+                <div class="field">
+                  <label for="draftDelivery">Delivery Information</label>
+                  <input id="draftDelivery" type="text" required maxlength="240" />
+                </div>
+                <div class="field span-2">
+                  <label for="draftOriginalTranscript">Original Transcript</label>
+                  <input id="draftOriginalTranscript" type="text" readonly />
+                </div>
+
+                <div class="draft-actions span-2">
+                  <button type="submit" class="btn btn-emerald" id="confirmPublishBtn">
+                    Confirm &amp; Update Storefront
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="rejectDraftBtn">
+                    Reject Draft
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <!-- 2. LIVE STOREFRONT & INVENTORY (FOR CUSTOMERS ANCHOR) -->
+          <section id="for-customers" class="card" aria-labelledby="storefront-heading">
+            <div class="section-head" id="live-storefront">
+              <div>
+                <span class="editorial-tag">Step 2 • Synchronized Catalog</span>
+                <h3 id="storefront-heading">Live Storefront</h3>
+              </div>
+              <span class="pill pill-emerald" id="storeAvailabilityBadge">Ready Now</span>
+            </div>
+
+            <div class="storefront-hero">
+              <div class="store-vendor-row">
+                <span class="store-vendor" id="storeVendorName">—</span>
+                <span class="store-updated" id="storeUpdatedAt">—</span>
+              </div>
+              <h4 class="store-product" id="storeProductName">—</h4>
+
+              <div class="store-promo hidden" id="storePromoBanner"></div>
+
+              <div class="store-metrics">
+                <div class="metric-tile">
+                  <span class="metric-label">Selling Price</span>
+                  <div class="metric-price-wrap">
+                    <strong class="metric-value text-amber" id="storePrice">₹0</strong>
+                    <span class="metric-strike hidden" id="storeOriginalPrice">₹0</span>
+                  </div>
+                  <small class="metric-sub" id="storeFloorHint">Min bargain floor: ₹0</small>
+                </div>
+
+                <div class="metric-tile">
+                  <span class="metric-label">Available Stock</span>
+                  <strong class="metric-value text-emerald" id="storeStock">0</strong>
+                  <small class="metric-sub" id="storeUnit">units</small>
+                </div>
+              </div>
+
+              <p class="store-delivery" id="storeDeliveryInfo">—</p>
+
+              <div class="store-cta-row">
+                <button type="button" class="btn btn-amber" id="storeOrderNowBtn">
+                  Order Now via Assistant
+                </button>
+                <button type="button" class="btn btn-ghost" id="storeQuickBuyOneBtn">
+                  Quick Book 1 Unit
+                </button>
+              </div>
+            </div>
+
+            <div class="catalog-strip">
+              <span class="field-label">Saved Storefront Items (Click to Activate)</span>
+              <div class="catalog-list" id="catalogList"></div>
+            </div>
+          </section>
+
+          <!-- 3. PROMOTIONAL POSTER GENERATOR -->
+          <section id="promo-poster" class="card" aria-labelledby="poster-heading">
+            <div class="section-head">
+              <div>
+                <span class="editorial-tag">Step 3 • Instant Marketing</span>
+                <h3 id="poster-heading">Promotional Poster</h3>
+              </div>
+              <button type="button" class="btn btn-amber btn-sm" id="downloadPosterBtn">
+                Download PNG
+              </button>
+            </div>
+
+            <div class="poster-stage">
+              <canvas id="posterCanvas" width="800" height="1000" aria-label="Auto-generated vendor promotional poster"></canvas>
+            </div>
+
+            <div class="poster-meta">
+              <span class="field-label">Direct Storefront QR Destination</span>
+              <code class="url-box" id="posterOrderUrl">—</code>
+            </div>
+          </section>
+
+          <!-- 4. AI BUYER SALES ASSISTANT -->
+          <section id="buyer-assistant" class="card" aria-labelledby="assistant-heading">
+            <div class="section-head">
+              <div>
+                <span class="editorial-tag">Step 4 • Conversational Commerce</span>
+                <h3 id="assistant-heading">AI Buyer Sales Assistant</h3>
+              </div>
+              <div class="assistant-voice-controls">
+                <button type="button" class="btn btn-ghost btn-sm" id="buyerMicEnBtn">Voice (en-IN)</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="buyerMicTaBtn">தமிழ்</button>
+              </div>
+            </div>
+
+            <div class="chat-feed" id="chatFeed" aria-live="polite"></div>
+
+            <div class="preset-row" aria-label="Sample buyer queries">
+              <button type="button" class="chip buyer-chip" data-msg="Is it available?">Is it available?</button>
+              <button type="button" class="chip buyer-chip" data-msg="What is the price?">What is the price?</button>
+              <button type="button" class="chip buyer-chip" data-msg="Can you give it for ₹120?">Bargain ₹120</button>
+              <button type="button" class="chip buyer-chip" data-msg="Can you give it for ₹135?">Offer ₹135</button>
+              <button type="button" class="chip buyer-chip chip-emerald" data-msg="Okay, confirm 2">Okay, confirm 2</button>
+            </div>
+
+            <form id="buyerChatForm" class="chat-input-row">
+              <input
+                id="buyerNameInput"
+                type="text"
+                value="Walk-in Customer"
+                aria-label="Customer name"
+                placeholder="Your name"
+                maxlength="80"
+                class="buyer-name-field"
+              />
+              <input
+                id="buyerMessageInput"
+                type="text"
+                placeholder="Ask stock, bargain price, or say 'Okay, confirm 2'..."
+                aria-label="Message to sales assistant"
+                required
+                maxlength="500"
+              />
+              <button type="submit" class="btn btn-amber" id="sendBuyerMsgBtn">Send</button>
+            </form>
+          </section>
+
+          <!-- 5. ORDER MANAGEMENT & DEMO PAYMENT -->
+          <section id="orders-feed" class="card" aria-labelledby="orders-heading">
+            <div class="section-head">
+              <div>
+                <span class="editorial-tag">Step 5 • Atomic Order Ledger</span>
+                <h3 id="orders-heading">Order Management</h3>
+              </div>
+              <span class="pill pill-amber" id="orderCountBadge">0 Orders</span>
+            </div>
+
+            <div class="demo-disclaimer">
+              <strong>DEMO PAYMENT NOTICE:</strong> Generated UPI references &amp; QR codes are 100% simulated for hackathon demonstration. No real money or external payment gateway is invoked.
+            </div>
+
+            <div class="orders-list" id="ordersList">
+              <div class="empty-state">No orders confirmed yet. Ask the AI Buyer Assistant to confirm an order!</div>
+            </div>
+          </section>
+
+          <!-- 6. DEAD-HOUR RESCUE -->
+          <section id="dead-hour" class="card span-full" aria-labelledby="dead-hour-heading">
+            <div class="section-head">
+              <div>
+                <span class="editorial-tag">Step 6 • Proactive Revenue Recovery</span>
+                <h3 id="dead-hour-heading">Dead-Hour Rescue</h3>
+              </div>
+              <div class="dead-hour-buttons">
+                <button type="button" class="btn btn-amber" id="triggerDeadHourBtn">
+                  Dead-Hour Rescue
+                </button>
+                <button type="button" class="btn btn-ghost hidden" id="clearDeadHourBtn">
+                  Restore Original Price
+                </button>
+              </div>
+            </div>
+
+            <p class="section-sub">
+              Simulates slow sales windows, recommends a margin-safe discount above your minimum price, and prepares a simulated local promo campaign upon vendor approval.
+            </p>
+
+            <div class="rescue-panel hidden" id="rescuePanel">
+              <div class="rescue-metrics">
+                <div class="metric-tile">
+                  <span class="metric-label">Simulated Slow Window</span>
+                  <strong class="metric-value text-amber" id="rescueIdleText">45 mins</strong>
+                  <small class="metric-sub" id="rescueOrdersLastHour">0 orders in last hour</small>
+                </div>
+                <div class="metric-tile">
+                  <span class="metric-label">Suggested Discount</span>
+                  <strong class="metric-value text-emerald" id="rescueDiscountPct">0%</strong>
+                  <small class="metric-sub" id="rescuePriceImpact">₹0 → ₹0</small>
+                </div>
+                <div class="metric-tile">
+                  <span class="metric-label">Margin Safety</span>
+                  <strong class="metric-value" id="rescueMarginBuffer">₹0</strong>
+                  <small class="metric-sub">Buffer above minimum price</small>
+                </div>
+              </div>
+
+              <p class="rescue-explanation" id="rescueExplanation"></p>
+
+              <div class="campaign-preview">
+                <span class="pill pill-amber">SIMULATED DEMO CAMPAIGN — NO REAL MESSAGES SENT</span>
+                <p id="rescueCampaignText"></p>
+              </div>
+
+              <div class="rescue-actions">
+                <button type="button" class="btn btn-emerald" id="approveRescueBtn">
+                  Approve &amp; Apply Offer to Storefront &amp; Poster
+                </button>
+                <button type="button" class="btn btn-ghost" id="dismissRescueBtn">
+                  Dismiss
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION F: BUILT FOR INDIA'S VOICES (WARM IVORY) -->
+    <section id="about" class="section-shell section-ivory" aria-labelledby="voices-heading">
+      <div class="container">
+        <div class="section-header-editorial reveal">
+          <span class="editorial-tag editorial-tag-ink">Section F • Built for India's Voices</span>
+          <h2 id="voices-heading">Every language deserves a place <span class="serif-italic serif-italic-ink">in the digital economy.</span></h2>
+          <p>
+            KuralConnect currently implements and tests live Web Speech recognition and deterministic NLP parsing for Tamil, Hindi, and Indian English / Tanglish — with zero unimplemented language claims.
+          </p>
+        </div>
+
+        <div class="languages-grid">
+          <article class="lang-card reveal" style="--stagger:0ms">
+            <div>
+              <span class="pill pill-amber-ink">Implemented • ta-IN</span>
+              <h3>தமிழ் (Tamil)</h3>
+              <p class="lang-desc">Supports Tamil script, Tamil numerals, spoken number words (பத்து, நாற்பது), and local units like முழம் &amp; பாக்கெட்.</p>
+              <div class="waveform-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="lang-sample">“இன்று 25 பாக்கெட் மசாலா சுண்டல் தயார், விலை 60 ரூபாய், குறைந்தபட்சம் 50 ரூபாய்”</div>
+            </div>
+            <button type="button" class="btn btn-outline-ink btn-sm lang-try-btn" data-sample="இன்று 25 பாக்கெட் மசாலா சுண்டல் தயார், விலை 60 ரூபாய், குறைந்தபட்சம் 50 ரூபாய்">
+              Test Tamil in Voice Console
+            </button>
+          </article>
+
+          <article class="lang-card reveal" style="--stagger:60ms">
+            <div>
+              <span class="pill pill-plum-ink">Implemented • hi-IN</span>
+              <h3>हिन्दी (Hindi)</h3>
+              <p class="lang-desc">Supports Devanagari script, Hindi number words (दस, चालीस), currency cues (रुपये), and minimum floors (न्यूनतम).</p>
+              <div class="waveform-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="lang-sample">“आज 10 किलो टमाटर तैयार, 40 रुपये, न्यूनतम 35 रुपये”</div>
+            </div>
+            <button type="button" class="btn btn-outline-ink btn-sm lang-try-btn" data-sample="आज 10 किलो टमाटर तैयार, 40 रुपये, न्यूनतम 35 रुपये">
+              Test Hindi in Voice Console
+            </button>
+          </article>
+
+          <article class="lang-card reveal" style="--stagger:120ms">
+            <div>
+              <span class="pill pill-emerald-ink">Implemented • en-IN</span>
+              <h3>English &amp; Tanglish</h3>
+              <p class="lang-desc">Handles natural code-switched Indian market speech like “Innaiku”, “rooba”, “muzham”, “vendam”, and “below”.</p>
+              <div class="waveform-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="lang-sample">“Innaiku 30 box ghee murukku ready, 150 rupees, minimum 130.”</div>
+            </div>
+            <button type="button" class="btn btn-outline-ink btn-sm lang-try-btn" data-sample="Innaiku 30 box ghee murukku ready, 150 rupees, minimum 130.">
+              Test Tanglish in Voice Console
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SECTION G: FINAL CALL TO ACTION (DEEP FOREST GREEN) -->
+    <section id="final-cta" class="section-shell section-forest" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <div class="final-cta-box reveal">
+          <div>
+            <span class="editorial-tag">Section G • Built for Indian Livelihoods</span>
+            <h2 id="final-cta-heading">Your business has a voice. <span class="serif-italic">Let the world hear it.</span></h2>
+            <p class="section-sub" style="color:var(--cream);opacity:0.88;margin:0">
+              Launch a live storefront in seconds, protect your minimum bargaining margin, and generate scannable local posters without typing a single spreadsheet.
+            </p>
+            <div class="final-cta-buttons">
+              <a href="#vendor-voice" class="btn btn-amber">Start as a vendor</a>
+              <a href="#for-customers" class="btn btn-emerald">Explore the marketplace</a>
+              <a href="#solution" class="btn btn-outline">Try the demo</a>
+            </div>
+          </div>
+
+          <div class="final-cta-art">
+            <img src="/static/assets/characters/elderly-customer.svg" alt="Paati Sundari speaking to shop locally" />
+            <img src="/static/assets/characters/young-customer.svg" alt="Ananya ordering via voice" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. EDITORIAL DARK FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 44" preserveAspectRatio="none">
+        <path d="M0 22 Q150 2 300 22 T600 22 T900 22 T1200 22" stroke="rgba(212,191,255,0.28)" stroke-width="1.5" fill="none"/>
+        <path d="M0 22 Q150 42 300 22 T600 22 T900 22 T1200 22" stroke="rgba(245,185,66,0.24)" stroke-width="1.2" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">கு</span>
+            <span>
+              <span class="brand-wordmark">KuralConnect</span>
+              <span class="brand-sub">Turning Every Vendor's Voice into Local Customers</span>
+            </span>
+          </div>
+          <p class="footer-blurb">
+            Voice-first commerce built for India's street vendors, florists, home kitchens, and neighbourhood shops. Powered locally by FastAPI, Pydantic, SQLite, and Web Speech API.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#character-universe">Character Universe</a></li>
+            <li><a href="#for-vendors">Vendor Reality</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#features">Live Workbench</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product &amp; Transparency</h4>
+          <ul>
+            <li><a href="#vendor-voice">Voice Console (ta-IN / hi-IN / en-IN)</a></li>
+            <li><a href="#for-customers">Live Storefront &amp; AI Assistant</a></li>
+            <li><a href="#promo-poster">QR Promotional Poster</a></li>
+            <li><span class="footer-note">Scaler × Wispr Flow Hackathon Round 2</span></li>
+            <li><span class="footer-note">UPI QRs &amp; Dead-Hour broadcasts are simulated demos</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-oversized" aria-hidden="true">
+        Your business has a <span class="serif-italic">voice.</span>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <span>KuralConnect • Theme: Livelihoods &amp; Small Business</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#vendor-voice" class="floating-demo-cta" id="floatingDemoCta">Try Voice Demo</a>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="/static/js/characters.js"></script>
+  <script src="/static/js/animations.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

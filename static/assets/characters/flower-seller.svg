@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 380" fill="none">
+  <ellipse cx="140" cy="356" rx="74" ry="12" fill="#040b08" fill-opacity="0.45"/>
+  <!-- Feet & saree hem -->
+  <path d="M116 330 L114 344 M160 330 L162 344" stroke="#b87648" stroke-width="11" stroke-linecap="round"/>
+  <path d="M94 210 L184 210 L194 334 C160 342 118 342 86 334 Z" fill="#d4bfff" stroke="#111815" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M87 318 L193 318 L194 334 C160 342 118 342 86 334 Z" fill="#194433"/>
+  <path d="M126 212 C122 252 124 292 128 336 M148 212 C146 254 148 292 152 336" stroke="#111815" stroke-width="1.4" stroke-opacity="0.45"/>
+  <!-- Blouse & draped pallu -->
+  <path d="M100 132 C102 114 118 106 140 106 C162 106 178 114 180 132 L184 210 L96 210 Z" fill="#194433" stroke="#111815" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M102 124 L178 206 L154 212 L94 148 Z" fill="#d4bfff" stroke="#111815" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M102 124 L178 206" stroke="#f5b942" stroke-width="3"/>
+  <!-- Arms -->
+  <path d="M98 138 C76 156 76 184 94 198" stroke="#b87648" stroke-width="12" stroke-linecap="round"/>
+  <path d="M180 138 C202 156 202 184 184 198" stroke="#b87648" stroke-width="12" stroke-linecap="round"/>
+  <!-- Gold bangles -->
+  <path d="M84 188 L95 196 M183 196 L194 188" stroke="#f5b942" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Hair bun with jasmine malligai gajra -->
+  <circle cx="164" cy="56" r="17" fill="#18201c" stroke="#111815" stroke-width="2.2"/>
+  <path d="M150 44 C162 40 176 48 178 64" stroke="#f7f2e8" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 7"/>
+  <!-- Head & Neck -->
+  <rect x="130" y="90" width="20" height="20" rx="8" fill="#b87648" stroke="#111815" stroke-width="2.2"/>
+  <path d="M114 64 C114 40 166 40 166 64 C166 88 154 98 140 98 C126 98 114 88 114 64 Z" fill="#c98a5b" stroke="#111815" stroke-width="2.4"/>
+  <path d="M113 62 C113 38 166 36 166 62 C156 50 138 48 113 62 Z" fill="#18201c" stroke="#111815" stroke-width="2.2"/>
+  <!-- Bindi, eyes & warm smile -->
+  <circle cx="140" cy="58" r="2.3" fill="#e05b47"/>
+  <path d="M124 63 Q129 60 134 63 M146 63 Q151 60 156 63" stroke="#111815" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="129" cy="69" r="2.5" fill="#111815"/>
+  <circle cx="151" cy="69" r="2.5" fill="#111815"/>
+  <path d="M133 83 Q140 90 147 83" stroke="#111815" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="122" cy="76" r="3.8" fill="#d97a6c" fill-opacity="0.32"/>
+  <circle cx="158" cy="76" r="3.8" fill="#d97a6c" fill-opacity="0.32"/>
+  <!-- Brass flower tray -->
+  <path d="M74 198 L206 198 L194 218 L86 218 Z" fill="#f5b942" stroke="#111815" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Jasmine & Marigold mounds -->
+  <path d="M88 198 C94 176 122 174 134 198 Z" fill="#f7f2e8" stroke="#111815" stroke-width="2"/>
+  <circle cx="144" cy="186" r="12" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <circle cx="164" cy="184" r="13" fill="#e05b47" stroke="#111815" stroke-width="2"/>
+  <circle cx="182" cy="188" r="11" fill="#f5b942" stroke="#111815" stroke-width="2"/>
+  <!-- Hanging jasmine garland -->
+  <path d="M98 218 C102 252 120 264 132 232" stroke="#f7f2e8" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 6"/>
+  <circle cx="94" cy="200" r="7" fill="#b87648" stroke="#111815" stroke-width="2"/>
+  <circle cx="186" cy="200" r="7" fill="#b87648" stroke="#111815" stroke-width="2"/>
+</svg>

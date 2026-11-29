@@ -1,0 +1,19 @@
+services:
+  kuralconnect:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kuralconnect-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - kuralconnect_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  kuralconnect_data:
